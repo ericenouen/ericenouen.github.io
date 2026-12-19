@@ -5,8 +5,25 @@ search: false
 
 @charset "utf-8";
 
+// === Teal accent ===
+// Theme variables use !default, so setting them before the imports overrides
+// both the skin and the base theme. (The "default" skin sets nothing.)
+$accent-color: #0F766E;
+$accent-color-hover: #0B5E57;
+
+$primary-color: $accent-color;
+$link-color: $accent-color;
+$link-color-visited: $accent-color;
+$link-color-hover: $accent-color-hover;
+$masthead-link-color-hover: $accent-color-hover;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+h2,
+.page__content h2 {
+  color: $accent-color;
+}
 
 // === Custom Button Styles ===
 .custom-btn {
@@ -38,13 +55,142 @@ search: false
   }
 }
 
+// === Fun page photo collage ===
+// Masonry-style columns: each photo keeps its own shape, so any mix of
+// landscape and portrait shots packs without gaps. Clicking opens the
+// theme's lightbox.
+.collage {
+  column-count: 3;
+  column-gap: 8px;
+  margin-top: 1.5em;
+
+  @media (max-width: 600px) {
+    column-count: 2;
+  }
+}
+
+.collage__item {
+  position: relative;
+  display: block;
+  margin-bottom: 8px;
+  overflow: hidden;
+  border-radius: 6px;
+  break-inside: avoid;
+  background: #1f2326;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+  }
+
+  &:hover img,
+  &:focus-visible img {
+    transform: scale(1.04);
+  }
+}
+
+.collage__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5em 0.6em 0.4em;
+  font-size: 0.7em;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+  pointer-events: none;
+}
+
+// === Fun page national parks map ===
+.park-map {
+  display: block; // the theme makes every <figure> a flex row
+  margin: 1em 0 0;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.park-map__land { fill: #e3e7ea; }
+
+.park-map__borders {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.park-map__dot {
+  fill: #a3abb1;
+  stroke: #fff;
+  stroke-width: 1.5;
+  cursor: default;
+  transition: r 0.15s ease;
+
+  &:hover { r: 9; }
+
+  &.is-visited {
+    fill: $accent-color;
+    &:hover { r: 11; }
+  }
+}
+
+// === Collapsible collage: show the top, fade out the rest until expanded ===
+.collage-wrap {
+  position: relative;
+
+  &.is-collapsed {
+    max-height: 720px;
+    overflow: hidden;
+
+    @media (max-width: 600px) { max-height: 900px; }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 140px;
+      background: linear-gradient(rgba(255, 255, 255, 0), $background-color);
+      pointer-events: none;
+    }
+  }
+}
+
+.show-more-btn {
+  display: block;
+  margin: 0.5em auto 0;
+  padding: 0.4em 1em;
+  border: 1px solid $accent-color;
+  border-radius: 999px;
+  background: transparent;
+  color: $accent-color;
+  font-family: $sans-serif;
+  font-size: 0.8em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    background: $accent-color;
+    color: #fff;
+  }
+}
+
 .badge-oral {
   display: inline-block;
   padding: 0.05em 0.5em;
   font-size: 0.75em;
   font-weight: 600;
   color: #fff;
-  background: #b31b1b; /* Cornell red; any accent color works */
+  background: $accent-color;
   border-radius: 4px;
-  vertical-align: middle;
+  vertical-align: 0.1em;
 }

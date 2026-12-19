@@ -1,0 +1,308 @@
+# National parks on the Fun page map.
+# To mark one: set `visited: true` (optionally add `year: 2025`).
+# x/y are map positions (generated); you shouldn't need to edit them.
+- name: "Acadia"
+  state: "ME"
+  x: 941.2
+  y: 110.6
+  visited: true
+- name: "Arches"
+  state: "UT"
+  x: 260.8
+  y: 288.5
+  visited: true
+- name: "Badlands"
+  state: "SD"
+  x: 392.0
+  y: 185.9
+  visited: false
+- name: "Big Bend"
+  state: "TX"
+  x: 354.6
+  y: 515.4
+  visited: false
+- name: "Biscayne"
+  state: "FL"
+  x: 825.4
+  y: 574.6
+  visited: true
+- name: "Black Canyon of the Gunnison"
+  state: "CO"
+  x: 292.6
+  y: 295.3
+  visited: false
+- name: "Bryce Canyon"
+  state: "UT"
+  x: 211.3
+  y: 306.5
+  visited: true
+- name: "Canyonlands"
+  state: "UT"
+  x: 252.9
+  y: 298.5
+  visited: true
+- name: "Capitol Reef"
+  state: "UT"
+  x: 231.3
+  y: 295.2
+  visited: false
+- name: "Carlsbad Caverns"
+  state: "NM"
+  x: 337.0
+  y: 447.3
+  visited: true
+- name: "Channel Islands"
+  state: "CA"
+  x: 65.3
+  y: 358.8
+  visited: true
+- name: "Congaree"
+  state: "SC"
+  x: 781.8
+  y: 394.9
+  visited: true
+- name: "Crater Lake"
+  state: "OR"
+  x: 72.3
+  y: 149.2
+  visited: true
+- name: "Cuyahoga Valley"
+  state: "OH"
+  x: 741.6
+  y: 228.3
+  visited: true
+- name: "Death Valley"
+  state: "CA"
+  x: 123.6
+  y: 320.2
+  visited: false
+- name: "Denali"
+  state: "AK"
+  x: 109.1
+  y: 527.6
+  visited: false
+- name: "Dry Tortugas"
+  state: "FL"
+  x: 771.6
+  y: 606.1
+  visited: false
+- name: "Everglades"
+  state: "FL"
+  x: 809.3
+  y: 584.8
+  visited: true
+- name: "Gates of the Arctic"
+  state: "AK"
+  x: 98.8
+  y: 492.6
+  visited: false
+- name: "Gateway Arch"
+  state: "MO"
+  x: 599.9
+  y: 303.5
+  visited: true
+- name: "Glacier"
+  state: "MT"
+  x: 227.5
+  y: 49.6
+  visited: false
+- name: "Glacier Bay"
+  state: "AK"
+  x: 166.2
+  y: 557.5
+  visited: false
+- name: "Grand Canyon"
+  state: "AZ"
+  x: 206.1
+  y: 340.7
+  visited: false
+- name: "Grand Teton"
+  state: "WY"
+  x: 257.4
+  y: 171.2
+  visited: false
+- name: "Great Basin"
+  state: "NV"
+  x: 180.3
+  y: 267.9
+  visited: false
+- name: "Great Sand Dunes"
+  state: "CO"
+  x: 329.3
+  y: 318.8
+  visited: false
+- name: "Great Smoky Mountains"
+  state: "TN/NC"
+  x: 725.1
+  y: 359.3
+  visited: true
+- name: "Guadalupe Mountains"
+  state: "TX"
+  x: 328.2
+  y: 452.2
+  visited: true
+- name: "Haleakalā"
+  state: "HI"
+  x: 302.9
+  y: 562.4
+  visited: true
+- name: "Hawaiʻi Volcanoes"
+  state: "HI"
+  x: 323.9
+  y: 592.6
+  visited: false
+- name: "Hot Springs"
+  state: "AR"
+  x: 552.7
+  y: 400.1
+  visited: false
+- name: "Indiana Dunes"
+  state: "IN"
+  x: 648.4
+  y: 230.4
+  visited: true
+- name: "Isle Royale"
+  state: "MI"
+  x: 611.8
+  y: 86.6
+  visited: false
+- name: "Joshua Tree"
+  state: "CA"
+  x: 128.2
+  y: 378.6
+  visited: true
+- name: "Katmai"
+  state: "AK"
+  x: 92.5
+  y: 566.4
+  visited: false
+- name: "Kenai Fjords"
+  state: "AK"
+  x: 113.9
+  y: 554.5
+  visited: false
+- name: "Kings Canyon"
+  state: "CA"
+  x: 96.0
+  y: 300.7
+  visited: false
+- name: "Kobuk Valley"
+  state: "AK"
+  x: 80.6
+  y: 493.8
+  visited: false
+- name: "Lake Clark"
+  state: "AK"
+  x: 98.9
+  y: 546.7
+  visited: false
+- name: "Lassen Volcanic"
+  state: "CA"
+  x: 66.9
+  y: 205.8
+  visited: false
+- name: "Mammoth Cave"
+  state: "KY"
+  x: 674.9
+  y: 330.6
+  visited: true
+- name: "Mesa Verde"
+  state: "CO"
+  x: 275.1
+  y: 325.2
+  visited: false
+- name: "Mount Rainier"
+  state: "WA"
+  x: 101.7
+  y: 65.2
+  visited: false
+- name: "New River Gorge"
+  state: "WV"
+  x: 760.9
+  y: 298.8
+  visited: true
+- name: "North Cascades"
+  state: "WA"
+  x: 120.9
+  y: 27.3
+  visited: false
+- name: "Olympic"
+  state: "WA"
+  x: 82.7
+  y: 33.4
+  visited: false
+- name: "Petrified Forest"
+  state: "AZ"
+  x: 245.2
+  y: 369.8
+  visited: false
+- name: "Pinnacles"
+  state: "CA"
+  x: 48.6
+  y: 296.1
+  visited: true
+- name: "Redwood"
+  state: "CA"
+  x: 31.4
+  y: 176.3
+  visited: true
+- name: "Rocky Mountain"
+  state: "CO"
+  x: 334.2
+  y: 257.8
+  visited: true
+- name: "Saguaro"
+  state: "AZ"
+  x: 222.3
+  y: 431.5
+  visited: false
+- name: "Sequoia"
+  state: "CA"
+  x: 91.8
+  y: 308.3
+  visited: false
+- name: "Shenandoah"
+  state: "VA"
+  x: 806.5
+  y: 280.2
+  visited: true
+- name: "Theodore Roosevelt"
+  state: "ND"
+  x: 382.3
+  y: 112.0
+  visited: false
+- name: "Voyageurs"
+  state: "MN"
+  x: 545.4
+  y: 81.3
+  visited: false
+- name: "White Sands"
+  state: "NM"
+  x: 305.5
+  y: 430.2
+  visited: true
+- name: "Wind Cave"
+  state: "SD"
+  x: 375.7
+  y: 188.9
+  visited: false
+- name: "Wrangell–St. Elias"
+  state: "AK"
+  x: 142.4
+  y: 542.4
+  visited: false
+- name: "Yellowstone"
+  state: "WY"
+  x: 265.2
+  y: 152.4
+  visited: false
+- name: "Yosemite"
+  state: "CA"
+  x: 85.2
+  y: 273.7
+  visited: true
+- name: "Zion"
+  state: "UT"
+  x: 194.9
+  y: 309.8
+  visited: true

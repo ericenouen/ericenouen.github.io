@@ -1,0 +1,15 @@
+{% comment %}
+  US national parks map. Park list and visited flags live in _data/parks.yml;
+  the land/border shapes in _includes/us-map-shapes.svg are generated.
+{% endcomment %}
+<figure class="park-map">
+  <svg viewBox="0 0 975 620" role="img" aria-labelledby="park-map-title">
+    <title id="park-map-title">Map of US national parks I've visited</title>
+    {% include us-map-shapes.svg %}
+    {% for p in site.data.parks %}
+    <circle class="park-map__dot{% if p.visited %} is-visited{% endif %}" cx="{{ p.x }}" cy="{{ p.y }}" r="{% if p.visited %}8{% else %}6{% endif %}">
+      <title>{{ p.name }}{% if p.visited %} — visited{% if p.year %} {{ p.year }}{% endif %}{% endif %}</title>
+    </circle>
+    {% endfor %}
+  </svg>
+</figure>

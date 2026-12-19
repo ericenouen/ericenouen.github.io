@@ -1,0 +1,5 @@
+{% assign p = include.row | strip | split: "|" %}
+<a class="collage__item" href="{{ '/assets/image/' | append: p[0] | relative_url }}"{% if p[1] %} title="{{ p[1] }}"{% endif %}>
+  <img src="{{ '/assets/image/' | append: p[0] | relative_url }}" alt="{{ p[1] | default: 'Outdoors' }}" loading="lazy">
+  {% if p[1] %}<span class="collage__caption">{{ p[1] }}</span>{% endif %}
+</a>
