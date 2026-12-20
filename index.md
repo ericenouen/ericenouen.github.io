@@ -4,7 +4,9 @@ author_profile: true
 title: Home
 ---
 
-I'm a third year PhD student at Cornell University studying Computer Science, advised by [Sainyam Galhotra](https://sainyamgalhotra.com/) and [Jennifer Sun](https://jenjsun.com/). Prior to Cornell, I received my bachelor's degree in Computer Science from The Ohio State University. Previously, I was supported by the 2025–2026 Bowers CIS–LinkedIn Fellowship.
+I'm a third year PhD student at Cornell University studying Computer Science, working with [Sainyam Galhotra](https://sainyamgalhotra.com/) and [Jennifer Sun](https://jenjsun.com/). Prior to Cornell, I received my bachelor's degree in Computer Science from The Ohio State University. 
+
+Previously, I was supported by the 2025–2026 Bowers CIS–LinkedIn Fellowship.
 
 I work on interpretability: understanding how models work internally so we can safely design, debug, and steer them.
 
